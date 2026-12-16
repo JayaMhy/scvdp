@@ -50,7 +50,7 @@ ipfs daemon
 If this work helps in your research, please cite:
 
     @article{NATH2023108607,
-    title = {AI and Blockchain-based source code vulnerability detection and prevention system for multiparty software development},
+    title = {{AI and Blockchain-based source code vulnerability detection and prevention system for multiparty software development}},
     journal = {Computers and Electrical Engineering},
     volume = {106},
     pages = {108607},
